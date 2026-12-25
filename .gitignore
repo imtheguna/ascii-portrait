@@ -1,0 +1,16 @@
+# Photos and their settings stay private: never commit them by accident
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.portrait.json
+!docs/demo.png
+
+__pycache__/
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
